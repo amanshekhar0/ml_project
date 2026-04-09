@@ -1,0 +1,69 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# =====================
+# Virtual Environment
+# =====================
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# =====================
+# Jupyter Notebooks (checkpoints)
+# =====================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =====================
+# Streamlit
+# =====================
+.streamlit/secrets.toml
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =====================
+# OS Files
+# =====================
+desktop.ini
+.DS_Store
+
+# =====================
+# Logs & temp files
+# =====================
+*.log
+*.tmp
+*.bak
+
+# =====================
+# Heroku / Deployment
+# =====================
+.heroku/
